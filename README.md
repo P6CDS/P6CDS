@@ -1,4 +1,4 @@
-<img align="left" src="./resources/Github Banner1.gif" width="1500"/>
+<img align="left" src="./resources/p6sfx.png" width="1500"/>
 /////////////////////////////////////////////////////////////////////////
 
 ![P6s's GitHub stats](https://github-readme-stats.vercel.app/api?username=P6CDS&theme=github_dark&show_icons=true)
